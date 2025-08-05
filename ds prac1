@@ -1,0 +1,36 @@
+#include<iostream>
+#include<string>
+using namespace std;
+void display(int arr[],int n){
+for(int i = 0; i<n;i++){
+    cout<<arr[i]<<" ";
+    
+}
+    
+}
+ void traverse(int arr[],int n){
+     for(int i = 0; i<5;i++){
+    cout<<arr[i]<<" ";
+}
+     
+ }
+ void search(int arr[],int n){
+     for(int i = 0; i<;i++){
+    if (arr[i]==32){
+    cout<<arr[i]<<" ";
+    }
+    }
+ }
+    int main()
+{
+    int arr[20]= {10,22,25,32,56,48,72};
+    int n=7;
+    cout<<"\nDisplay array"<<endl;
+    display(arr,n);
+    cout<<endl<<"\nTraversal of array"<<endl;
+    traverse(arr,n);
+     cout<<endl<<"\nSearch of array"<<endl;
+    search(arr,n);
+   
+    return 0;
+}
